@@ -1,0 +1,10 @@
+.env
+data/
+models/
+outputs/
+logs/
+*.db
+*.sqlite
+*.key
+*.pem
+

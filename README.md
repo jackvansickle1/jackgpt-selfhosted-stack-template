@@ -1,0 +1,28 @@
+# JackGPT Self-Hosted Stack Template
+
+Recruiter-safe Docker Compose template inspired by a local JackGPT infrastructure stack. It shows how the services fit together without publishing private tunnel credentials, local volumes, account data, model files, or admin configuration.
+
+## Services
+
+- Ollama-compatible model server
+- OpenWebUI-style chat surface
+- Private metasearch service
+- Image-generation web UI placeholder
+- Optional reverse proxy edge
+
+## Safety Scope
+
+This is a template, not the live production stack. It intentionally omits:
+
+- Cloudflare tunnel tokens and account IDs
+- `.env` files and secret keys
+- User databases, chats, logs, model weights, and generated images
+- Private hostnames or local machine paths
+
+## Usage
+
+```bash
+copy .env.example .env
+docker compose up -d
+```
+
